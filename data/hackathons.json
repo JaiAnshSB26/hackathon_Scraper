@@ -60,14 +60,14 @@
     "link": "https://code-for-humanity.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "SLAY HACKS",
-    "date": "Nov 07 - Dec 07, 2026",
-    "link": "https://slayy-hacks.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
     "title": "Build with AI - PICO Space Program",
     "date": "Nov 18, 2026 - Feb 01, 2027",
     "link": "https://pico-space-program.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
+    "title": "SLAY HACKS",
+    "date": "Nov 07 - Dec 25, 2026",
+    "link": "https://slayy-hacks.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "GenHacks",
@@ -85,6 +85,11 @@
     "link": "https://launchpad-hacks.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
+    "title": "Twilio Voice AI Hackathon",
+    "date": "Dec 01, 2026 - Jan 25, 2027",
+    "link": "https://twilio.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
     "title": "AI Agents for Founders Challenge — HETIC 2026",
     "date": "Nov 04 - Dec 18, 2026",
     "link": "https://ai-agents-founders-hetic-26.devpost.com/?ref_feature=challenge&ref_medium=discover"
@@ -95,14 +100,14 @@
     "link": "https://safespace-hacks.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "Syntax Summit",
-    "date": "Jul 18, 2026 - Jan 14, 2027",
-    "link": "https://syntax-summit.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
     "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
     "date": "Nov 04 - Dec 04, 2026",
     "link": "https://ai-for-medicine.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
+    "title": "Syntax Summit",
+    "date": "Jul 18, 2026 - Jan 14, 2027",
+    "link": "https://syntax-summit.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "The Dawn of Superintelligence | Kaya AI Grand Challenge",
@@ -110,29 +115,24 @@
     "link": "https://kaya-ai-grand-challenge.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
+    "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
+    "date": "Nov 01 - Dec 09, 2026",
+    "link": "https://ml-build-challenge-4.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
     "title": "InnovArt 2027: Art and Technology Hack Day",
     "date": "Aug 23, 2026 - Jan 02, 2027",
     "link": "https://innovart2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
-    "date": "Nov 01 - Dec 02, 2026",
-    "link": "https://ml-build-challenge-4.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "Code for Change",
-    "date": "Nov 05 - Dec 01, 2026",
-    "link": "https://code-for-change-global.devpost.com/?ref_feature=challenge&ref_medium=discover"
+    "title": "AI OpenBuild",
+    "date": "Nov 05 - Dec 10, 2026",
+    "link": "https://ai-openbuild.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "AccessED Hacks",
     "date": "Oct 17 - Dec 20, 2026",
     "link": "https://accessed-hacks.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "AI OpenBuild",
-    "date": "Nov 05 - Dec 10, 2026",
-    "link": "https://ai-openbuild.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "Silicon Valley Buildathon",
@@ -143,6 +143,11 @@
     "title": "Green Shift Hacks",
     "date": "Oct 18 - Dec 10, 2026",
     "link": "https://green-shift-hacks.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
+    "title": "Zyrelyx Global AI Hackathon",
+    "date": "Dec 01 - 07, 2026",
+    "link": "https://zyrelyx-global-ai-hackathon.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "Taskforge",
@@ -158,11 +163,6 @@
     "title": "Teens in AI Global Challenge 2027",
     "date": "Nov 15, 2026 - Feb 15, 2027",
     "link": "https://teens-in-ai.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "Zyrelyx Global AI Hackathon",
-    "date": "Dec 01 - 07, 2026",
-    "link": "https://zyrelyx-global-ai-hackathon.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "Creators AI Winter Challenge",
@@ -185,19 +185,14 @@
     "link": "https://inceptrix-hackathon.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
+    "title": "Econet E-Novate Hackathon 2026",
+    "date": "Dec 02 - 08, 2026",
+    "link": "https://econet-e-novate-hackathon-2026.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
     "title": "STEM For Tomorrow",
     "date": "Nov 30 - Dec 19, 2026",
     "link": "https://stem-for-tomorrow.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "thanksgiving thank you hackathon",
-    "date": "Nov 27 - Dec 01, 2026",
-    "link": "https://thanksgiving-hackathon.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "Innovate for Impact",
-    "date": "Nov 29 - Dec 18, 2026",
-    "link": "https://innovate-for-impact-32265.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "DIU Dev Meetup 2026",
@@ -205,14 +200,24 @@
     "link": "https://diu-devthon.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "Global Perceive Drawing Challenge",
-    "date": "Nov 23 - Dec 20, 2026",
-    "link": "https://perceive-drawing-challenge.devpost.com/?ref_feature=challenge&ref_medium=discover"
+    "title": "Innovate for Impact",
+    "date": "Nov 29 - Dec 18, 2026",
+    "link": "https://innovate-for-impact-32265.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "Peninsula Innovation Hackathon",
     "date": "Nov 10 - Dec 10, 2026",
     "link": "https://peninsula-innovation-hackathon.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
+    "title": "Global Perceive Drawing Challenge",
+    "date": "Nov 23 - Dec 20, 2026",
+    "link": "https://perceive-drawing-challenge.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
+    "title": "HACKRISE'26",
+    "date": "Nov 29, 2026 - Jan 31, 2027",
+    "link": "https://hackrise-26.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "unihacks",
@@ -230,19 +235,9 @@
     "link": "https://phystech2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "HACKRISE'26",
-    "date": "Nov 29, 2026 - Jan 31, 2027",
-    "link": "https://hackrise-26.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
     "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
     "date": "Dec 01 - 31, 2026",
     "link": "https://305codefestdec2026.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "Fanshawe Hacks",
-    "date": "Nov 25 - Dec 03, 2026",
-    "link": "https://fanshawe-hacks.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "Global Open source competition (Elite Coders Winter of Code)",
@@ -250,14 +245,29 @@
     "link": "https://ecwoc.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "PIXL Project Showcase",
-    "date": "Nov 30 - Dec 04, 2026",
-    "link": "https://pixl-project-showcase.devpost.com/?ref_feature=challenge&ref_medium=discover"
+    "title": "Fanshawe Hacks",
+    "date": "Nov 25 - Dec 03, 2026",
+    "link": "https://fanshawe-hacks.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "Artificiathon 2026",
     "date": "Nov 29 - Dec 05, 2026",
     "link": "https://artificiathon-2026.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
+    "title": "PIXL Project Showcase",
+    "date": "Nov 30 - Dec 04, 2026",
+    "link": "https://pixl-project-showcase.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
+    "title": "Dev Winter of Creativity",
+    "date": "Dec 02 - 08, 2026",
+    "link": "https://devwoc.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
+    "title": "TestSubmissionHackathon",
+    "date": "Dec 02, 2026",
+    "link": "https://testsubmissionhackathon.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "UrbanForge: Engineering Tomorrow's Cities",
@@ -295,6 +305,11 @@
     "link": "https://build4all.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
+    "title": "FRONTIER//26",
+    "date": "Dec 04 - 24, 2026",
+    "link": "https://frontier26.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
     "title": "evensonarisnord",
     "date": "Dec 31, 2026",
     "link": "https://evensonarisnord.devpost.com/?ref_feature=challenge&ref_medium=discover"
@@ -305,9 +320,9 @@
     "link": "https://hacksussex-gamejam-2026.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "FRONTIER//26",
-    "date": "Dec 04 - 11, 2026",
-    "link": "https://frontier26.devpost.com/?ref_feature=challenge&ref_medium=discover"
+    "title": "Syntax Hacks 2026",
+    "date": "Dec 14, 2026 - Jan 17, 2027",
+    "link": "https://syntax-hacks-2026.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "Build Beyond Hackathon",
@@ -318,11 +333,6 @@
     "title": "OVO Hack 48",
     "date": "Dec 18 - 20, 2026",
     "link": "https://ovo-hack-48.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "Syntax Hacks 2026",
-    "date": "Dec 14, 2026 - Jan 17, 2027",
-    "link": "https://syntax-hacks-2026.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "Brewing Codes 4.0",
@@ -350,6 +360,11 @@
     "link": "https://hackai-toronto.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
+    "title": "HackTheFashion Global'26",
+    "date": "Dec 08 - 31, 2026",
+    "link": "https://hackthefashion-global-26.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
     "title": "MACHINE AGE",
     "date": "Jan 01 - Mar 31, 2027",
     "link": "https://machineage.devpost.com/?ref_feature=challenge&ref_medium=discover"
@@ -360,9 +375,9 @@
     "link": "https://hackstorm3.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "HackTheFashion Global'26",
-    "date": "Dec 08 - 31, 2026",
-    "link": "https://hackthefashion-global-26.devpost.com/?ref_feature=challenge&ref_medium=discover"
+    "title": "PromptWarsXSyntaxSquad",
+    "date": "Dec 09, 2026",
+    "link": "https://promptwarsxsyntaxsquad.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "BearHacks 2027",
@@ -370,19 +385,19 @@
     "link": "https://bearhacks2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
+    "title": "DeveloperWeek New York 2027 Hackathon",
+    "date": "May 31 - Jun 17, 2027",
+    "link": "https://developerweek-new-york-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
     "title": "Hoya Hacks 2027",
     "date": "Jan 22 - 24, 2027",
     "link": "https://hoya-hacks-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "PromptWarsXSyntaxSquad",
-    "date": "Dec 09, 2026",
-    "link": "https://promptwarsxsyntaxsquad.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "DeveloperWeek New York 2027 Hackathon",
-    "date": "May 31 - Jun 17, 2027",
-    "link": "https://developerweek-new-york-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
+    "title": "Zero-G Hacks",
+    "date": "Dec 04 - 07, 2026",
+    "link": "https://zero-g-hacks.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "CSAIC Hack-AI-Thon",
@@ -395,9 +410,9 @@
     "link": "https://vibecode-animated-maps.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "Zero-G Hacks",
-    "date": "Dec 04 - 07, 2026",
-    "link": "https://zero-g-hacks.devpost.com/?ref_feature=challenge&ref_medium=discover"
+    "title": "SunnyHacks Jan 2027",
+    "date": "Jan 25 - Feb 01, 2027",
+    "link": "https://sunnyhacks-jan-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "H.A.R.D. Hack 2027",
@@ -405,9 +420,9 @@
     "link": "https://h-a-r-d-hack-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "SunnyHacks Jan 2027",
-    "date": "Jan 25 - Feb 01, 2027",
-    "link": "https://sunnyhacks-jan-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
+    "title": "Hackstead: Winterfest",
+    "date": "Dec 06 - 20, 2026",
+    "link": "https://hackstead.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "HackTCNJ 2027",
@@ -425,14 +440,14 @@
     "link": "https://ntu-beyond-binary-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "Hackstead: Winterfest",
-    "date": "Dec 06 - 20, 2026",
-    "link": "https://hackstead.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
     "title": "Women in Data 2026",
     "date": "Dec 15 - 18, 2026",
     "link": "https://women-in-data-2026.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
+    "title": "Launchly Project Sprint",
+    "date": "Jan 27 - Feb 24, 2027",
+    "link": "https://launchlyapp.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "WiCS Hackathon",
@@ -445,11 +460,6 @@
     "link": "https://megahackathon-27.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "Launchly Project Sprint",
-    "date": "Jan 27 - Feb 24, 2027",
-    "link": "https://launchlyapp.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
     "title": "GoatHacks 2027",
     "date": "Mar 26 - 28, 2027",
     "link": "https://goathacks-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
@@ -460,9 +470,9 @@
     "link": "https://hook-em-hacks-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "CodeTheCure Winter Hackathon",
-    "date": "Dec 19, 2026 - Jan 06, 2027",
-    "link": "https://codethecure-winter-hackathon.devpost.com/?ref_feature=challenge&ref_medium=discover"
+    "title": "DevNetwork [API + Cloud + AI] Hackathon 2027",
+    "date": "Sep 03 - 10, 2027",
+    "link": "https://devnetwork-api-hackathon-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "hacks test",
@@ -470,9 +480,9 @@
     "link": "https://youtube-automation-hackathon.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "DevNetwork [API + Cloud + AI] Hackathon 2027",
-    "date": "Sep 03 - 10, 2027",
-    "link": "https://devnetwork-api-hackathon-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
+    "title": "CodeTheCure Winter Hackathon",
+    "date": "Dec 19, 2026 - Jan 06, 2027",
+    "link": "https://codethecure-winter-hackathon.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "CrackleHacks",
@@ -485,14 +495,19 @@
     "link": "https://knightlytics.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
+    "title": "hack::peel 2026",
+    "date": "Dec 12 - 13, 2026",
+    "link": "https://hack-peel.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
     "title": "Desert Dev Lab 2027",
     "date": "Apr 24 - 25, 2027",
     "link": "https://desert-dev-lab-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "hack::peel 2026",
-    "date": "Dec 12 - 13, 2026",
-    "link": "https://hack-peel.devpost.com/?ref_feature=challenge&ref_medium=discover"
+    "title": "BurHacks - AI For The Little Things",
+    "date": "Feb 05 - 12, 2027",
+    "link": "https://burhacks.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "Civic Hacks 2027",
@@ -505,6 +520,11 @@
     "link": "https://ticket-to-hack.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
+    "title": "HenHacks 2027",
+    "date": "Mar 06 - 07, 2027",
+    "link": "https://henhacks2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
     "title": "TechArenaX Vibe Coding Challenge — Season 01",
     "date": "Dec 06 - 09, 2026",
     "link": "https://techarenax-vcc-s01.devpost.com/?ref_feature=challenge&ref_medium=discover"
@@ -515,19 +535,19 @@
     "link": "https://spartahack-12.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "BurHacks - AI For The Little Things",
-    "date": "Feb 05 - 12, 2027",
-    "link": "https://burhacks.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
     "title": "Forgehacks",
     "date": "Feb 27 - 28, 2027",
     "link": "https://forgehacks-biztech.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "HenHacks 2027",
-    "date": "Mar 06 - 07, 2027",
-    "link": "https://henhacks2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
+    "title": "VisionHacks",
+    "date": "Jan 30, 2027",
+    "link": "https://visionhacks.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
+    "title": "NSH @RPI 2027",
+    "date": "Jan 30 - 31, 2027",
+    "link": "https://nsh-rpi-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "N/A",
@@ -545,14 +565,14 @@
     "link": "https://devhacks-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
+    "title": "RebelHacks 2027",
+    "date": "Feb 20 - 21, 2027",
+    "link": "https://rebelhacks-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
     "title": "Kent Hack Enough 2027",
     "date": "Mar 06 - 07, 2027",
     "link": "https://khe-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "VisionHacks",
-    "date": "Dec 05, 2026",
-    "link": "https://visionhacks.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "Arioron Think 2026",
@@ -565,14 +585,9 @@
     "link": "https://hackthecure.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "NSH @RPI 2027",
-    "date": "Jan 30 - 31, 2027",
-    "link": "https://nsh-rpi-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "RebelHacks 2027",
-    "date": "Feb 20 - 21, 2027",
-    "link": "https://rebelhacks-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
+    "title": "JanHacks™ 2027",
+    "date": "Jan 01 - Mar 01, 2027",
+    "link": "https://janhacks-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "checkpoint journeys — hanoi",
@@ -595,9 +610,9 @@
     "link": "https://business-battkefuekd.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "JanHacks™ 2027",
-    "date": "Jan 01 - Mar 01, 2027",
-    "link": "https://janhacks-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
+    "title": "MOROCCO DEV CHALLENGE 2027",
+    "date": "Jan 01 - 08, 2027",
+    "link": "https://morocco-dev-challenge-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "nwHacks 2027",
@@ -635,14 +650,19 @@
     "link": "https://open-sourcery-f26-showcase.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "MOROCCO DEV CHALLENGE 2027",
-    "date": "Jan 01 - 08, 2027",
-    "link": "https://morocco-dev-challenge-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
     "title": "Steel City Codes Healthcare Hackathon",
     "date": "Jan 01 - 15, 2027",
     "link": "https://scc-healthcare-hackathon.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
+    "title": "DragonHacks 2027: Fire and Ice",
+    "date": "Jan 16 - 17, 2027",
+    "link": "https://dragonhacks-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
+    "title": "Columbia DevFest 2027",
+    "date": "Feb 06 - 07, 2027",
+    "link": "https://columbia-devfest-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "HackVA",
@@ -653,6 +673,11 @@
     "title": "BisonHacks 2027",
     "date": "Feb 20 - 21, 2027",
     "link": "https://bisonhacks-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
+    "title": "delete",
+    "date": "Feb 27 - 28, 2027",
+    "link": "https://lancerhacks-x-32289.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "Hack the Galaxy",
@@ -705,14 +730,14 @@
     "link": "https://bitsxlamarato-2026.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
+    "title": "Algosoup FDE Hackathon",
+    "date": "Dec 13, 2026",
+    "link": "https://algosoup-fde-hackathon.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
     "title": "LancerHacks X",
     "date": "Feb 27 - 28, 2027",
     "link": "https://lancerhacks-x-32290.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "delete",
-    "date": "Feb 27 - 28, 2027",
-    "link": "https://lancerhacks-x-32289.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "HackUNCP 2027",
@@ -720,24 +745,19 @@
     "link": "https://hackuncp-2027.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
+    "title": "VandyHacks XIII",
+    "date": "Apr 09 - 11, 2027",
+    "link": "https://vandyhacks-xiii.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
     "title": "Build305",
     "date": "Apr 10 - 11, 2027",
     "link": "https://build305.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "Global AI Builder’s Challenge",
-    "date": "Nov 21 - 28, 2026",
-    "link": "https://global-ai-builders-challenge.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
     "title": "OBSCURA: Satellite AI Research Challenge",
     "date": "Nov 18 - 30, 2026",
     "link": "https://obscura.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "Bath Game Jam 2026",
-    "date": "Nov 23 - 30, 2026",
-    "link": "https://jam26.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "Westside Build Challenge",
@@ -820,6 +840,11 @@
     "link": "https://the-great-agent-hackathon.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
+    "title": "Global AI Builder’s Challenge",
+    "date": "Nov 21 - 28, 2026",
+    "link": "https://global-ai-builders-challenge.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
     "title": "HackMTY 2026",
     "date": "Sep 12 - 13, 2026",
     "link": "https://hackmty-26.devpost.com/?ref_feature=challenge&ref_medium=discover"
@@ -850,11 +875,6 @@
     "link": "https://inspire-hackathon.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "EthnoHack",
-    "date": "Nov 02 - 08, 2026",
-    "link": "https://ethnohack2026.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
     "title": "STEMergent Hacks 2026",
     "date": "Oct 31 - Nov 15, 2026",
     "link": "https://stemergent-hacks.devpost.com/?ref_feature=challenge&ref_medium=discover"
@@ -863,6 +883,11 @@
     "title": "Prism Build Challenge",
     "date": "Aug 12 - 20, 2026",
     "link": "https://prismbuild.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
+    "title": "Code for Change",
+    "date": "Nov 05 - Dec 01, 2026",
+    "link": "https://code-for-change-global.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "CSC Winter Sparkathon",
@@ -1365,14 +1390,14 @@
     "link": "https://ntu-x-st-engineering-hackathon.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "305 Veterans Hackathon Edition November 2026 — 305Hackathons.vercel.app",
-    "date": "Nov 01 - 30, 2026",
-    "link": "https://305veteransnov2026.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
     "title": "MTC x Grammarly: Agents in Action",
     "date": "Oct 16, 2026",
     "link": "https://mtc-x-grammarly.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
+    "title": "305 Veterans Hackathon Edition November 2026 — 305Hackathons.vercel.app",
+    "date": "Nov 01 - 30, 2026",
+    "link": "https://305veteransnov2026.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "FUSE Society Blueprint 2026",
@@ -1460,14 +1485,14 @@
     "link": "https://accountable-agents.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
-    "title": "Hack The City 2026",
-    "date": "Sep 21 - 25, 2026",
-    "link": "https://hackthecity2026.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
     "title": "ESE1110 Fall 2026",
     "date": "Nov 12 - 19, 2026",
     "link": "https://ese1110f26.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
+    "title": "Hack The City 2026",
+    "date": "Sep 21 - 25, 2026",
+    "link": "https://hackthecity2026.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
     "title": "hackTurin",
@@ -1535,6 +1560,11 @@
     "link": "https://castgnypitch2026.devpost.com/?ref_feature=challenge&ref_medium=discover"
   },
   {
+    "title": "Bath Game Jam 2026",
+    "date": "Nov 23 - 30, 2026",
+    "link": "https://jam26.devpost.com/?ref_feature=challenge&ref_medium=discover"
+  },
+  {
     "title": "305 EmpowHER Edition October 2026 — 305Hackathons.vercel.app",
     "date": "Oct 14 - 31, 2026",
     "link": "https://305empowheroct2026.devpost.com/?ref_feature=challenge&ref_medium=discover"
@@ -1543,80 +1573,5 @@
     "title": "#SFTechWeek - Decision-Grade AI @ Stanford ⚡️ A Buildathon on LLM Trust",
     "date": "Oct 10, 2026",
     "link": "https://ai-trust.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "Kurukshetra CTF",
-    "date": "Oct 03, 2026",
-    "link": "https://kurukshetractf.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "HackKentucky",
-    "date": "Sep 11 - 12, 2026",
-    "link": "https://hackkentucky.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "CRC Hacks",
-    "date": "Nov 09 - 17, 2026",
-    "link": "https://crc-student-hackathon.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "Black Code Collective Hacktoberfest",
-    "date": "Oct 12 - 24, 2026",
-    "link": "https://bcc-hacktoberfest.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "SEPHacks 2026",
-    "date": "Oct 16 - 17, 2026",
-    "link": "https://sephacks-2026.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "RecT Solutions Hackathon: Beyond the CV 2026",
-    "date": "Oct 10 - 11, 2026",
-    "link": "https://rect-hackathon.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "CityCamp Gainesville Hack Day",
-    "date": "Sep 20 - 23, 2026",
-    "link": "https://citycamp-hack-day.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "Ground Truth: The Live Agents Hackathon - powered by You.com",
-    "date": "Nov 14, 2026",
-    "link": "https://ground-truth-you-hack.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "Hacktoberfest Hack Day Dhaka",
-    "date": "Oct 18, 2026",
-    "link": "https://hacktoberfest-hack-day-dhaka.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "Solix AI Hackathon 2026",
-    "date": "Oct 26 - 29, 2026",
-    "link": "https://solix-ai-hackathon-2026.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "Build Something AI Cannot Do Alone @ Cal",
-    "date": "Oct 17, 2026",
-    "link": "https://build-something-ai-cannot-do.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "Battle of the Personal Brains",
-    "date": "Sep 21, 2026",
-    "link": "https://battle-of-the-brains-sf-26.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "DevHacks",
-    "date": "Nov 14 - 15, 2026",
-    "link": "https://devhacks2026.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "YCP Hacks 2026",
-    "date": "Nov 07 - 08, 2026",
-    "link": "https://ycp-hacks-2026.devpost.com/?ref_feature=challenge&ref_medium=discover"
-  },
-  {
-    "title": "Women's Hack Night",
-    "date": "Oct 02, 2026",
-    "link": "https://women-s-hack-night.devpost.com/?ref_feature=challenge&ref_medium=discover"
   }
 ]
